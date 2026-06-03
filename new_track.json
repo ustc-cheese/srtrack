@@ -1,0 +1,53 @@
+{
+  "impedance": "csr.txt",
+  "out": "",
+  "ring": {
+    "energy_eV": 1400000000.0,
+    "circum_m": 172.8,
+    "h": 200,
+    "tau_d_s": 0.0010,
+    "sigma_z0_m": 0.00287,
+    "sigma_delta0": 0.00123,
+    "nu_s": 0.008075651475,
+    "turns": 10000,
+    "steps_per_turn": 1,
+    "grid_points": 4096,
+    "q_min": -12.0,
+    "q_max": 12.0,
+    "seed": 1
+  },
+  "numerics": {
+    "macro_particles": 10000000,
+    "record_step": 10,
+    "diffusion": "ou"
+  },
+  "wake": {
+    "noncausal_wake": true,
+    "wake_sign": 1.0,
+    "ifft_nout": 0,
+    "freq_taper": "none",
+    "taper_frac": 0.00,
+    "wake_kernel": "wake",
+    "kick_mode": "distributed",
+    "drive_factor": 25.0,
+    "start_sigma": -12.0,
+    "end_sigma": 12.0,
+    "dump_wake": true,
+    "wake_plot_range_sigma": 20.0
+  },
+  "current": {
+    "IminA": 0.1,
+    "ImaxA": 1.6,
+    "nI": 15
+  },
+  "summary": {
+    "window_fraction": 0.2
+  },
+  "diagnostics": {
+    "tail_turns": 2000,
+    "phase_space": true,
+    "phase_space_samples": 1000000,
+    "phase_space_snapshots": 5,
+    "hist_bins": 400
+  }
+}
